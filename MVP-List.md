@@ -1,1 +1,7 @@
-Welcome to the query wiki!
+MVP List for the Quora clone project:
+* Questions
+* Answers/comments on answers
+* Search Questions
+* Topics/Tags
+* Bonus: Upvotes, order questions by popularity
+* Bonus: Replies to comments
