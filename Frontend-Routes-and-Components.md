@@ -1,33 +1,36 @@
-Frontend:
-    Components:
-        App
-            NavBar
-            Root --> rendered through the routes below by the App component
-            Footer
-            
-    /
-        Homepage
 
-    /login
-        SessionForm
+Component Structure:
+* `Root`
+  * `App`
+    * `NavBar`
+    * `Main`
+    * `Sidebar`
 
-    /signup
-        SessionForm
+The following routes are rendered through the `App` component  
+          
+* `/`
+  * `Homepage`
 
-    /frontpage
-        PostIndex
-            PostIndexItem
+* `/login`
+  * `SessionForm`
 
-    /users/:user_id
-        ProfileComponent
-        PostIndex
-            PostIndexItem
+* `/signup`
+  * `SessionForm`
 
-    /posts/new
-        PostForm
+* `/frontpage`
+  * `PostIndex`
+    * `PostIndexItem`
 
-    /posts/:post_id
-        PostShow
+* `/users/:user_id`
+  * `ProfileComponent`
+  * `PostIndex`
+    * `PostIndexItem`
 
-    /posts/:post_id/edit
-        PostForm
+* `/posts/new`
+  * `PostForm`
+
+* `/posts/:post_id`
+  * `PostShow`
+
+* `/posts/:post_id/edit`
+  * `PostForm`
