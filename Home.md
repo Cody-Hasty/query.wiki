@@ -7,4 +7,4 @@ Welcome to the Query wiki, please see the below links for a breakdown of this pr
 * [[Frontend Routes|frontend-routes-and-components]]
 
 Live demo:
-* [[Live Website (work in progress)|]]
+* Live Website (work in progress)
