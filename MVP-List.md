@@ -30,5 +30,9 @@ MVP List:
  * Live website URL that will reflect and run this project with its current changes
  * Will be kept maintained and connected to this Github repository
 
+
+***
+
 Bonus: Upvotes, order questions by popularity
+
 Bonus: Replies to comments
