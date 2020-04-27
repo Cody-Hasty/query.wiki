@@ -1,4 +1,4 @@
-{
+```{
     entities: {
         users: {
             1: {
@@ -96,4 +96,4 @@
         share: ["You must be logged in to complete this action"],
     },
     session: { currentUserId: 2}
-}
+}```
