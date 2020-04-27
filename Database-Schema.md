@@ -11,6 +11,7 @@
 | `session_token` | string | unique, not null |
 | `credentials` | string | none |
 
+***
 
 **`posts`**
 
@@ -24,6 +25,8 @@
 
 * `author_id` references `users.id`
 
+***
+
 **`comments`**
 | Variable Name  |    Type     |  Parameters |
 |----------|:-------------:|------:|
@@ -35,6 +38,8 @@
 * `author_id` references `users.id`
 * `post_id` references `posts.id`
 
+***
+
 **`likes`**
 
 | Variable Name  |    Type     |  Parameters |
@@ -45,6 +50,8 @@
 
 * `post_id` references `posts.id`
 * `user_id` references `users.id`
+
+***
 
 **`shares`**
 
