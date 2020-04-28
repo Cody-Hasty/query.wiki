@@ -3,6 +3,7 @@
 |----------|------:|
 | GET /api/user/:id | display one user |
 | POST /api/users | create a new user |
+| PATCH /api/user/:id | edit user (only self) |
 | DELETE /api/user/:id | delete a user |
 
 ***
