@@ -21,7 +21,7 @@ The following routes are rendered through the `App` component
   * `PostIndex`
     * `PostIndexItem`
 
-* `/users/:user_id`
+* `/profile/:user_id`
   * `ProfileComponent`
   * `PostIndex`
     * `PostIndexItem`
