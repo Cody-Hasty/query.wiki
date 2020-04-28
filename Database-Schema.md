@@ -13,7 +13,7 @@
 
 ***
 
-**`posts`**
+**`questions`**
 
 | Variable Name  |    Type     |  Parameters |
 |----------|:-------------:|------:|
