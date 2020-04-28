@@ -8,7 +8,7 @@
 | `email` | string | unique, not null |
 | `username` | string | not null |
 | `password_digest` | string | not null |
-| `session_token` | string | unique, not null |
+| `session_token` | string | not null |
 | `credentials` | string | none |
 
 ***
